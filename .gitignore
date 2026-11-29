@@ -1,0 +1,17 @@
+# build output
+build/
+*.class
+classes.dex
+*.unsigned.apk
+*.aligned.apk
+
+# temp / scratch
+*.tmp
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.gradle/
+local.properties

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.healthdbhook"
+    android:versionCode="15" android:versionName="7.1-dark">
+    <application android:label="运动健康导出"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".MainActivity"
+            android:exported="true"
+            android:label="运动健康导出"
+            android:theme="@android:style/Theme.Material.NoActionBar"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="capture health.db passphrase" />
+        <meta-data android:name="xposedminversion" android:value="82" />
+        <!-- LSPosed 静态作用域：启用模块时自动推荐勾选 -->
+        <meta-data android:name="xposedscope" android:resource="@array/xposed_scope" />
+    </application>
+</manifest>

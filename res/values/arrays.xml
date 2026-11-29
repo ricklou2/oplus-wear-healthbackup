@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LSPosed 推荐作用域：只勾选运动健康主包 -->
+    <string-array name="xposed_scope">
+        <item>com.heytap.wearable.health</item>
+    </string-array>
+</resources>

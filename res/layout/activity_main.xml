@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="20dp"
+        android:paddingBottom="20dp"
+        android:paddingLeft="18dp"
+        android:paddingRight="18dp">
+
+        <!-- 标题 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="运动健康导出"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <!-- 状态行（颜色由代码动态控制） -->
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="● 检测中…"
+            android:textColor="#888888"
+            android:textSize="13sp" />
+
+        <!-- 分隔线 -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="12dp"
+            android:background="#2A2A2A" />
+
+        <!-- 口令标签 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="数据库口令"
+            android:textColor="#6B6B6B"
+            android:textSize="11sp" />
+
+        <!-- 口令显示框（终端绿） -->
+        <TextView
+            android:id="@+id/pass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#1A1A1A"
+            android:padding="10dp"
+            android:gravity="center"
+            android:text="— — —"
+            android:textColor="#7CFFB2"
+            android:textSize="11sp"
+            android:fontFamily="monospace"
+            android:breakStrategy="simple" />
+
+        <!-- 复制口令（绿） -->
+        <Button
+            android:id="@+id/copy"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:layout_marginTop="12dp"
+            android:text="复制口令"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#00C853"
+            android:enabled="false" />
+
+        <View
+            android:layout_width="40dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="10dp"
+            android:background="#2A2A2A" />
+
+        <!-- 一键导出（主操作蓝） -->
+        <Button
+            android:id="@+id/export"
+            android:layout_width="match_parent"
+            android:layout_height="38dp"
+            android:text="一键导出备份"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="#2979FF" />
+
+        <!-- 强行停止（危险红） -->
+        <Button
+            android:id="@+id/force_stop"
+            android:layout_width="match_parent"
+            android:layout_height="34dp"
+            android:layout_marginTop="8dp"
+            android:text="强行停止运动健康"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:background="#FF5252" />
+
+        <!-- 刷新状态（次要灰） -->
+        <Button
+            android:id="@+id/refresh"
+            android:layout_width="match_parent"
+            android:layout_height="32dp"
+            android:layout_marginTop="8dp"
+            android:text="刷新状态"
+            android:textSize="11sp"
+            android:textColor="#BBBBBB"
+            android:background="#1F1F1F" />
+
+        <!-- 底部信息 -->
+        <TextView
+            android:id="@+id/info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="每 3 秒自动刷新"
+            android:textColor="#7A7A7A"
+            android:textSize="10sp"
+            android:lineSpacingExtra="2dp" />
+
+    </LinearLayout>
+</ScrollView>
