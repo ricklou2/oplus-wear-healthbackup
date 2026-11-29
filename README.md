@@ -133,3 +133,18 @@ adb install release/healthbackup.apk
 ### 詳情與授權
 
 完整中文文件（含口令格式與資料庫欄位對照）見 [README.zh-CN.md](README.zh-CN.md)，參考應用程式見 [reference/README.md](reference/README.md)。採用 MIT 授權條款，見 [LICENSE](LICENSE)；使用條款見 [DISCLAIMER.md](DISCLAIMER.md)。僅供在你自己的裝置上學習研究。
+
+---
+
+## Donate
+
+**English:** If you would like to donate to me:
+
+**简体中文：** 如果你想捐赠支持我：
+
+**繁體中文：** 如果你想捐贈支持我：
+
+- USDT (BEP20): `0xf411865df639a6c39ba628856c4b193a3f7779a0`
+- USDT (TRC20): `TCcHxQaE9As3a2nUBPYXXgue4HsPeHot8s`
+- USDT (ERC20): `0xf411865df639a6c39ba628856c4b193a3f7779a0`
+- HKD (FPS): Bank `930 EPAYLINKS TECHNOLOGY CO., LIMITED`; Account `ricklou2@outlook.com`
